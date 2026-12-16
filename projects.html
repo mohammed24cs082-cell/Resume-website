@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Mohammed Junaid</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<div class="wrap"><nav>
+<a class="brand" href="index.html">Mohammed <b>Junaid</b></a>
+<a href="index.html">Home</a>
+<a href="resume.html">Resume</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+</nav></div>
+</header>
+<section class="title"><div class="wrap">
+<h1>Projects</h1>
+<p>A few things I have built</p>
+</div></section>
+
+<main class="wrap pull">
+<div class="card filters" role="group" aria-label="Filter projects">
+<button class="chip active" type="button" data-f="all">All</button>
+<button class="chip" type="button" data-f="web">Web</button>
+<button class="chip" type="button" data-f="java">Java</button>
+</div>
+<div class="cards">
+<div class="card project" data-cat="web"><h3>Online Quiz App</h3><p class="meta">HTML, CSS, JavaScript</p><p>A quiz with a timer and instant score.</p><button class="more-btn" type="button" aria-expanded="false">Show details</button><div class="more"><ul><li>Multiple-choice questions with a timer</li><li>Score shown at the end</li><li>Built with plain JavaScript</li></ul></div></div>
+<div class="card project" data-cat="web"><h3>Portfolio Website</h3><p class="meta">HTML, CSS, jQuery</p><p>This site, hosted free on GitHub Pages.</p><button class="more-btn" type="button" aria-expanded="false">Show details</button><div class="more"><ul><li>Four linked pages with a responsive layout</li><li>Dark mode, typing effect and project filter</li><li>Contact form that opens your email app</li></ul></div></div>
+<div class="card project" data-cat="java"><h3>Student Record Manager</h3><p class="meta">Java</p><p>A console app to add, search and delete student records.</p><button class="more-btn" type="button" aria-expanded="false">Show details</button><div class="more"><ul><li>Uses classes, objects and ArrayList</li><li>Menu-driven console interface</li><li>Practises core Java and problem solving</li></ul></div></div>
+</div>
+</main>
+<footer>&copy; <span id="year">2026</span> Mohammed Junaid</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
