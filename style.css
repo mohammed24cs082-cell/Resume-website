@@ -147,3 +147,19 @@ header{position:sticky;top:0;z-index:50}
  .reveal{opacity:1}
 }
 @media print{#progress,#top,.icon,.filters,.more-btn,.stats{display:none!important}body,.card{background:#fff!important;color:#000!important}h2,h3,.meta{color:#000!important}.more{grid-template-rows:1fr}}
+/* ===== better print layout ===== */
+@media print{
+  @page{margin:12mm}
+  html,body{font-size:11pt}
+  body{line-height:1.4}
+  .pull{margin-top:0!important}
+  main{padding:0}
+  .wrap{max-width:none;padding:0}
+  .reveal,.reveal.in{opacity:1!important;animation:none!important;transform:none!important}
+  .resume{display:grid!important;grid-template-columns:200px 1fr;gap:12px}
+  .card{box-shadow:none!important;border:1px solid #ccc;margin-bottom:10px;padding:10px 14px;break-inside:avoid}
+  .side{background:#f3f3f3!important}
+  .side .tags li{font-size:9pt}
+  .entry{break-inside:avoid}
+  h2{margin-bottom:6px}
+}
